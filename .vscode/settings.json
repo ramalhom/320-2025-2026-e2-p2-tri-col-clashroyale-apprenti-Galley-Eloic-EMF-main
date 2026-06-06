@@ -1,0 +1,16 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.referencedLibraries": [
+        "/Users/mario/Downloads/320-2025-2026-e2-p2-tri-col-clashroyale-apprenti-Galley-Eloic-EMF-main/lib/lib/javafx.base.jar",
+        "/Users/mario/Downloads/320-2025-2026-e2-p2-tri-col-clashroyale-apprenti-Galley-Eloic-EMF-main/lib/lib/javafx.swing.jar",
+        "/Users/mario/Downloads/320-2025-2026-e2-p2-tri-col-clashroyale-apprenti-Galley-Eloic-EMF-main/lib/lib/javafx.web.jar",
+        "/Users/mario/Downloads/320-2025-2026-e2-p2-tri-col-clashroyale-apprenti-Galley-Eloic-EMF-main/lib/gson-2.10.1.jar",
+        "/Users/mario/Downloads/320-2025-2026-e2-p2-tri-col-clashroyale-apprenti-Galley-Eloic-EMF-main/lib/lib/javafx.fxml.jar",
+        "/Users/mario/Downloads/320-2025-2026-e2-p2-tri-col-clashroyale-apprenti-Galley-Eloic-EMF-main/lib/lib/javafx.controls.jar",
+        "/Users/mario/Downloads/320-2025-2026-e2-p2-tri-col-clashroyale-apprenti-Galley-Eloic-EMF-main/lib/lib/javafx-swt.jar",
+        "/Users/mario/Downloads/320-2025-2026-e2-p2-tri-col-clashroyale-apprenti-Galley-Eloic-EMF-main/lib/lib/javafx.graphics.jar",
+        "/Users/mario/Downloads/320-2025-2026-e2-p2-tri-col-clashroyale-apprenti-Galley-Eloic-EMF-main/lib/lib/javafx.media.jar"
+    ]
+}
